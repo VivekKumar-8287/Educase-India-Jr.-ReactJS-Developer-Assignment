@@ -1,4 +1,5 @@
 # **Educase India – Jr. ReactJS Developer Assignment**
+🚀 **Live Demo:** [https://educaseindiajrreact.netlify.app/](https://educaseindiajrreact.netlify.app/)
 
 A **React + Tailwind CSS** frontend project featuring:
 
@@ -105,3 +106,8 @@ App runs at: `http://localhost:5173`
 ## 🎥 **Demo Video / Screenshots**
 
 Demo video of the landing, login, signup, and profile pages here.
+https://github.com/user-attachments/assets/44b9cabb-f0d2-4407-a056-3cdd56e3b9b3
+
+
+
+
